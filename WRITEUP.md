@@ -34,9 +34,11 @@ Limitations
 - Hardware resources depend on the selected App Service Plan (for example, some plans support up to four CPU cores per instance).
 
 Recommendation
+
 Azure App Service is the most appropriate solution for deploying the CMS application.
 
 Justification
+
 The CMS is a Flask web application that integrates with Azure SQL Database, Azure Blob Storage, and Microsoft Entra ID. Since it is a standard web application, it does not require full control over the operating system or custom server software.
 
 Azure App Service provides built-in integration with GitHub for continuous deployment, supports automatic scaling, and reduces operational overhead because Azure manages the infrastructure, operating system, and security updates. These features allow developers to focus on the application rather than server administration.
