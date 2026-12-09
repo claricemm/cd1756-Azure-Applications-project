@@ -2,7 +2,8 @@
 
 ### Analyze, choose, and justify the appropriate resource option for deploying the app.
 
-Azure Virtual Machine (VM)
+Option 1: Azure Virtual Machine (VM)
+
 Advantages
 - Provides full access to the virtual machine, allowing complete control over the operating system and installed software.
 - Supports both Linux and Windows operating systems.
@@ -10,12 +11,14 @@ Advantages
 - Supports custom VM images.
 - Multiple VMs can be grouped to provide high availability, reliability, and redundancy.
 - Suitable for applications that require full infrastructure control or custom software.
+
 Limitations
 - More expensive than Azure App Service.
 - The customer is responsible for configuring, updating, maintaining, securing, and scaling the virtual machines.
 - Requires more administrative effort and ongoing maintenance.
 
-Azure App Service
+Option 2: Azure App Service
+
 Advantages
 - Platform as a Service (PaaS) for hosting web applications, REST APIs, and mobile backends.
 - Supports continuous deployment from GitHub and Azure DevOps.
@@ -23,6 +26,7 @@ Advantages
 - Azure manages the operating system, security updates, and infrastructure.
 - Simplifies deployment and reduces operational overhead.
 - Well suited for web applications developed with frameworks such as Flask.
+
 Limitations
 - Limited access to the underlying operating system.
 - Cannot install arbitrary software on the host server.
