@@ -4,9 +4,10 @@ basedir = os.path.abspath(os.path.dirname(__file__))
 
 class Config(object):
     SECRET_KEY = os.environ.get('SECRET_KEY') or 'secret-key'
-
+# The configuration values and credentials are stored in the CMSproject App Service Environment Variables.
+# They are loaded from the environment at runtime instead of being hardcoded in this file.
     BLOB_ACCOUNT = os.environ.get('BLOB_ACCOUNT') or 'articlewebapp'
-    BLOB_STORAGE_KEY = os.environ.get('BLOB_STORAGE_KEY') or 'YHoU+B01I+JQUVwuWJ735bZzNG5CoDKxA6d3RKco6qbYwn7I35y8Z2LwjhDXcVeZfz0vmWfJdt8v+AStU9MdxA=='
+    BLOB_STORAGE_KEY = os.environ.get('BLOB_STORAGE_KEY') or 'ENTER_BLOB_STORAGE_KEY'
     BLOB_CONTAINER = os.environ.get('BLOB_CONTAINER') or 'imagesarticle'
 
     SQL_SERVER = os.environ.get('SQL_SERVER') or 'server-article-app.database.windows.net'
