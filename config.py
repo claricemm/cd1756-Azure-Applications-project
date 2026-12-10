@@ -7,7 +7,7 @@ class Config(object):
 
     BLOB_ACCOUNT = os.environ.get('BLOB_ACCOUNT') or 'articlewebapp'
     BLOB_STORAGE_KEY = os.environ.get('BLOB_STORAGE_KEY') or 'YHoU+B01I+JQUVwuWJ735bZzNG5CoDKxA6d3RKco6qbYwn7I35y8Z2LwjhDXcVeZfz0vmWfJdt8v+AStU9MdxA=='
-    BLOB_CONTAINER = os.environ.get('BLOB_CONTAINER') or 'imagesarticles'
+    BLOB_CONTAINER = os.environ.get('BLOB_CONTAINER') or 'imagesarticle'
 
     SQL_SERVER = os.environ.get('SQL_SERVER') or 'server-article-app.database.windows.net'
     SQL_DATABASE = os.environ.get('SQL_DATABASE') or 'article-db'
